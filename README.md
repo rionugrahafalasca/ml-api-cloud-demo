@@ -18,8 +18,7 @@ This project implements a machine learning inference service that:
 ---
 
 ## Project Structure
-
-
+```
 ml-api-cloud-demo/
 │
 ├── app/ # FastAPI application
@@ -31,7 +30,7 @@ ml-api-cloud-demo/
 ├── Dockerfile # Container configuration
 ├── requirements.txt # Project dependencies
 └── .gitignore
-
+```
 
 ---
 
